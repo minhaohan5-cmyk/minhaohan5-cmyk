@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**minhaohan5-cmyk/minhaohan5-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Haohan Min.
 
-Here are some ideas to get you started:
+🎓 Ph.D. Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 Research Interests:
+- Embodied AI
+- Micro/Nano Robotics
+- Vision-Language-Action Models
+- Physics-Informed Neural Networks
+- Reinforcement Learning
+
+🌱 Currently working on:
+- MG-VTLA
+- Micro-scale robotic manipulation
+- Multimodal foundation models
+
+📫 Email:
+xxx@xxx.com
+
+---
+
+## 🔥 Selected Projects
+
+- MG-VTLA
+- PINN for Plastic-Damage Constitutive Modeling
+- SEM-based Micro Manipulation Robot
+
+---
+
+## 🛠 Languages and Tools
+
+Python | PyTorch | ROS | Unity | C++ | Matlab
+
