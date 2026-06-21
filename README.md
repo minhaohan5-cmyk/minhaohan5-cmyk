@@ -2,7 +2,7 @@
 
 I'm Haohan Min.
 
-🎓 Ph.D. Student
+🎓 Master Student
 
 🔬 Research Interests:
 - Embodied AI
@@ -17,7 +17,7 @@ I'm Haohan Min.
 - Multimodal foundation models
 
 📫 Email:
-xxx@xxx.com
+mhh24@mails.tsinghua.edu.cn
 
 ---
 
